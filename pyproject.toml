@@ -8,10 +8,10 @@ license-files = ["LICENSE"]
 authors = [{name = "Dasun Sathasara"}]
 requires-python = ">=3.13,<3.14"
 dependencies = [
-  "fastapi>=0.162.2,<1", "uvicorn>=0.34,<1", "httpx>=0.28,<1",
-  "pydantic-settings>=2.16.2,<3", "google-genai>=3.0.0,<4",
-  "imageio-ffmpeg>=0.8.1,<1", "json-repair>=0.64.8,<1", "filelock>=4.2.10,<5",
-  "numpy>=1.24,<3",
+  "fastapi>=0.165.0,<1", "uvicorn>=0.34,<1", "httpx>=0.29.0,<1",
+  "pydantic-settings>=2.16.3,<3", "google-genai>=3.6.1,<4",
+  "imageio-ffmpeg>=0.8.2,<1", "json-repair>=0.64.9,<1", "filelock>=4.3.2,<5",
+  "numpy>=2.5.5,<3",
 ]
 
 [project.scripts]
@@ -32,7 +32,7 @@ exclude = ["src/gloss/assets/fonts/_StudioFeixenSansVariable.ttf", "frontend/pub
 packages = ["src/gloss"]
 
 [dependency-groups]
-dev = ["ruff>=0.17.4,<1", "ty==0.0.100"]
+dev = ["ruff>=0.17.6,<1", "ty==0.0.112"]
 
 [tool.ruff]
 target-version = "py313"
